@@ -1,45 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://gongdeok-song-choice.namanavi.com/2005/Atom">
 <channel>
-  <title><![CDATA[노래방]]></title>
+  <title><![CDATA[대흥 대흥 풀싸롱 추천 가이드]]></title>
   <link>https://gongdeok-song-choice.namanavi.com</link>
-  <description><![CDATA[노래방 - 공덕 노래방 내돈내산 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 21:10:37 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 21:10:37 GMT</lastBuildDate>
+  <description><![CDATA[대흥 풀싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 09:22:42 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 09:22:42 GMT</lastBuildDate>
   <atom:link href="https://gongdeok-song-choice.namanavi.com/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[공덕 노래방 내돈내산 vs 공덕 노래방 내돈내산 비교 — 어디가 더 좋을까? 비교 분석]]></title>
-      <link>https://gongdeok-song-choice.namanavi.com/posts/compare-002-1i2ceo2.html</link>
-      <guid isPermaLink="true">https://gongdeok-song-choice.namanavi.com/posts/compare-002-1i2ceo2.html</guid>
-      <description><![CDATA[공덕 지역에서 노래방을 고를 때는 위치, 시설, 가격, 예약 방식 등 여러 요소를 종합적으로 살펴보는 것이 중요합니다. 각 업소마다 제공하는 룸 크기, 음향 장비, 부가 서비스 차이가 크기 때문에 사전에 정보를 비교하면 만족도가 높아집니다.]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    
-    
-    
-    <item>
-      <title><![CDATA[판타지 애니 설정 속 북유럽 세계수(Yggdrasil) 전승의 변형 패턴 고찰]]></title>
-      <link>https://gongdeok-song-choice.namanavi.com/posts/normal-2.html</link>
-      <guid isPermaLink="true">https://gongdeok-song-choice.namanavi.com/posts/normal-2.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[전설적인 애니메이터들의 타이밍 미학: 리미티드 3코마 작화법의 운동학]]></title>
-      <link>https://gongdeok-song-choice.namanavi.com/posts/normal-3.html</link>
-      <guid isPermaLink="true">https://gongdeok-song-choice.namanavi.com/posts/normal-3.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
-    </item>
-    
-    <item>
-      <title><![CDATA[형이 알려주는 공덕 노래방 내돈내산, 타일러 더든의 싱글프레임보다 더 찢어진 현실]]></title>
-      <link>https://gongdeok-song-choice.namanavi.com/posts/review-002.html</link>
-      <guid isPermaLink="true">https://gongdeok-song-choice.namanavi.com/posts/review-002.html</guid>
-      <description><![CDATA[야, 너네가 인터넷에서 뒤져봤자 나올 리도 없는 얘기를 해줄게. 의 تلك 단 4 프레임 삽입 장면? 그거 편집자가 실수한 게 아니야. 우리 소품팀이 예산 부족으로 알리익스프레스에서 뜬금없이 사온 'Model-X 1998 플라스틱 비누' 하나가 명장면을 만든 거라고. ]]></description>
-      <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[대흥 대흥 풀싸롱 추천 가이드 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://gongdeok-song-choice.namanavi.com/</link>
+      <guid isPermaLink="true">https://gongdeok-song-choice.namanavi.com/</guid>
+      <description><![CDATA[대흥 풀싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 09:22:42 GMT</pubDate>
     </item>
 </channel>
 </rss>
